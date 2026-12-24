@@ -10,6 +10,14 @@
 
 A one-page resume with a photo for veterinarians and veterinary graduates starting out. A "Case mix" line under the name sums up small and large animal work and surgeries assisted, with a small square photo at the top right. The wide column holds the internship, education and clinical cases; the narrow column holds skills, registration and languages. Sans headings in denim blue, serif body text, clean spacing.
 
+## Who this is for
+
+A one-page resume with a photo for veterinarians and veterinary graduates starting out.
+
+## Keywords
+
+Stable resume template, Stable resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
